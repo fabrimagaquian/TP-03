@@ -11,14 +11,24 @@ int main(void) {
 	
 	imc = peso / (altura * altura);
 	
-	printf("\n Su Ìndice de masa corporal es: %.2f\n", imc);
+	printf("\n Su √≠ndice de masa corporal es: %.2f\n", imc);
 	
-	printf("    indice    |  CondiciÛn\n");
+	printf("    indice    |  Condici√≥n\n");
 	printf("-----------------------------\n");
 	printf("    <18.5     |  Bajo peso\n");
 	printf(" 18.5 a 24.9  |  Normal\n");
 	printf(" 25.0 a 29.9  |  Sobrepeso\n");
 	printf("     >=30     |  Obesidad\n");
-	
+
+	printf("\nUsted se encuentra en la condici√≥n: ");
+if (imc < 18.5) {
+    printf("Bajo peso\n");
+} else if (imc >= 18.5 && imc <= 24.9) {
+    printf("Normal\n");
+} else if (imc >= 25.0 && imc <= 29.9) {
+    printf("Sobrepeso\n");
+} else {
+    printf("Obesidad\n");
+}
 	return 0;
 }
