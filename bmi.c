@@ -3,11 +3,21 @@
 int main(void) {
 	float peso, altura, imc;
 	
-	printf("Ingrese el peso en kg: ");
-	scanf("%f", &peso);
-	
-	printf("Ingrese la altura en metros: ");
-	scanf("%f", &altura);
+ do {
+        printf("Ingrese el peso en kg: ");
+        scanf("%f", &peso);
+        if (peso <= 0) {
+            printf("Error: El peso debe ser un numero positivo.\n");
+        }
+    } while (peso <= 0);
+
+    do {
+        printf("Ingrese la altura en metros: ");
+        scanf("%f", &altura);
+        if (altura <= 0) {
+            printf("Error: La altura debe ser un numero positivo.\n");
+        }
+    } while (altura <= 0);
 	
 	imc = peso / (altura * altura);
 	
